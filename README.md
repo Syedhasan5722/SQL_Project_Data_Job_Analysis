@@ -255,3 +255,10 @@ The analysis led to several key observations:
 ### Closing Thoughts
 
 This project strengthened my SQL skills and gave me a clearer understanding of the data analyst job market. The findings can help guide decisions about which skills to develop and which opportunities to explore. For aspiring data analysts, focusing on skills that are both frequently requested and associated with competitive salaries can be a useful way to prepare for the job market. The project also reinforced the importance of continuous learning as tools and employer requirements continue to evolve.
+
+
+## Acknowledgements
+
+Special thanks to [Luke Barousse](https://www.youtube.com/@LukeBarousse) for his SQL course, which helped me build a foundation in beginner SQL concepts and develop my practical skills. I followed his course and used what I learned to work on this project. The course also provided the dataset used for the analysis.
+
+I appreciate his clear teaching and the resources he makes available to help beginners get started with data analytics.
