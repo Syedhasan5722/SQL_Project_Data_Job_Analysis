@@ -7,8 +7,6 @@
 # Background
 This project was created to make the data analyst job market easier to understand by identifying well-paid roles and frequently requested skills. The goal is to help job seekers focus their efforts and make more informed career decisions.
 
-The data comes from my [SQL Course](https://lukebarousse.com/sql) and includes information about job titles, salaries, locations, and the skills listed in job postings.
-
 ### I used SQL queries to explore the following questions:
 
 1. What are the top-paying data analyst jobs?
